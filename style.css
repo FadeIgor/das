@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+
+}
+
+:root{
+    font-size: 12px;
+}
+
+.flex-container {
+    display: flex;
+}
+
+header{
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 2vw;
+    font-size: 1.5rem;
+}
+
+header h1{
+    font-size: 4rem;
+    color: orange;
+}
+
+header span{
+    color: orange;
+}
+
+.baner {
+    background-image:url(img/baner.jpg);
+    background-size: cover;
+    height: 50vw;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.baner h1{
+    font-size: 4rem;
+    color: white;
+}
+.h1baner {
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.h1baner span{
+    color: orange;
+}
+
+.baner span{
+    align-self: flex-end;
+    font-size: 6rem;
+}
+
+.baner h2 {
+    color: orange;
+    font-size: 3rem;
+}
+
+nav{
+    background-color: orange;
+}
+nav a{
+    text-decoration: none;
+    font-size: 5rem;
+    color: #ffecd9;
+}
+nav a:hover{
+    color: black;
+}
+
+nav ul{
+    display: flex;
+    text-decoration: none;
+    list-style-type: none;
+    justify-content: space-around;
+    width: 100%;
+}
+
+
+.ofirmie {
+    justify-content: center;
+}
+
+.artykul {
+    display: flex;
+    flex-direction: column;
+    width: 20vw;
+    margin: 2vw;
+    font-size: 1.2rem;
+}
+
+.artykul h3{
+    size: 2rem;
+}
+
+.artykul img {
+    align-self: center;
+    width: 10vw;
+    height: auto;
+}
+
+.galeria {
+    flex-direction: row;
+}
+
+.zdjduze{
+    flex-shrink: 0;
+    margin: 1vw;
+}
+.zdjmale {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-left: 2vw;
+    margin-top: 2vw;
+}
+.zdjmale img {
+    min-width: 150px;
+    width: 17vw;
+    height: auto;
+    margin-right: 2vw;
+    margin-bottom: 2vw;
+}
+
+footer {
+    background-color: black;
+    color: orange;
+    font-size: 2rem;
+    padding: 2vw;
+    flex-direction: column;
+}
+
+.box1 {
+    justify-content: space-around;
+}
+footer p{
+    margin-top: 1vw;
+    align-self: center;
+}
+
+@media screen and (max-width:800px){
+    .ofirmie {
+        flex-direction: column;
+    }
+
+    .zdjmale {
+        display: none;
+    }
+}   
